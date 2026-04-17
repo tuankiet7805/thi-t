@@ -36,8 +36,8 @@
 ### Bước 1 — Clone repository
 
 ```bash
-git clone https://github.com/DucTrinh244/TUANKIET_CODER.git
-cd TUANKIET_CODER/aishop-backend
+git clone https://github.com/tuankiet7805/thi-t.git
+cd aishop-backend
 ```
 
 ---
