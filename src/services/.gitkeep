@@ -1,0 +1,12 @@
+/**
+ * services/.gitkeep
+ * Thư mục chứa business logic theo từng module
+ * services sẽ được bổ sung trong các module tiếp theo:
+ * - auth.service.js
+ * - user.service.js
+ * - product.service.js
+ * - order.service.js
+ * - otp.service.js
+ * - email.service.js
+ * - etc.
+ */

@@ -1,0 +1,10 @@
+/**
+ * validators/.gitkeep
+ * Thư mục chứa Joi validation schemas
+ * validators sẽ được bổ sung theo từng module:
+ * - auth.schema.js
+ * - user.schema.js
+ * - product.schema.js
+ * - order.schema.js
+ * - etc.
+ */

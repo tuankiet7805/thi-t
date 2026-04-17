@@ -1,0 +1,10 @@
+/**
+ * controllers/.gitkeep
+ * Thư mục chứa các controller theo từng module
+ * controllers sẽ được bổ sung trong các module tiếp theo:
+ * - auth.controller.js
+ * - user.controller.js
+ * - product.controller.js
+ * - order.controller.js
+ * - etc.
+ */

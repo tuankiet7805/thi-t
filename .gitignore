@@ -1,0 +1,42 @@
+# ============================================================
+# AIShop Backend - .gitignore
+# ============================================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (KHÔNG commit .env thực tế)
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# File uploads
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build output
+dist/
+build/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Sequelize migration temp
+.sequelizerc.tmp
